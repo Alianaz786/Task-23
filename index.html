@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Choose Your Internship Path</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header Section -->
+  <header class="header">
+    <h1>Choose Your Internship Path</h1>
+    <p class="subtitle">Flexible options designed for every learner or client</p>
+  </header>
+<!-- Billing Toggle -->
+<div class="billing-toggle">
+  <span>Monthly</span>
+  <label class="switch">
+    <input type="checkbox" id="billingToggle" onchange="toggleBilling()" />
+    <span class="slider round"></span>
+  </label>
+  <span>Yearly</span>
+</div>
+
+  <!-- Pricing Plans Section -->
+  <section class="pricing">
+    <div class="card">
+      <h2>Starter</h2>
+      <p class="price">Free</p>
+      <ul>
+        <li>Access to basic resources</li>
+        <li>Email support</li>
+        <li>Community access</li>
+        <li>1 project per month</li>
+        <li>Certificate of completion</li>
+      </ul>
+      <button class="btn" onclick="openPopup('Starter')">Get Started</button>
+    </div>
+
+    <div class="card popular">
+      <div class="badge">Most Popular</div>
+      <h2>Pro</h2>
+      <p class="price">PKR 499/month</p>
+      <ul>
+        <li>Everything in Starter</li>
+        <li>Weekly live sessions</li>
+        <li>Premium content</li>
+        <li>5 projects per month</li>
+        <li>Mentorship support</li>
+      </ul>
+      <button class="btn" onclick="openPopup('Pro')">Apply Now</button>
+    </div>
+
+    <div class="card">
+      <h2>Advanced</h2>
+      <p class="price">PKR 999/month</p>
+      <ul>
+        <li>Everything in Pro</li>
+        <li>1-on-1 Coaching</li>
+        <li>Unlimited projects</li>
+        <li>Interview preparation</li>
+        <li>Priority support</li>
+      </ul>
+      <button class="btn" onclick="openPopup('Advanced')">Apply Now</button>
+    </div>
+  </section>
+
+  <!-- Modal Popup -->
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <span class="close-btn" onclick="closePopup()">&times;</span>
+      <h2>Thanks for choosing a plan!</h2>
+      <p id="popup-plan"></p>
+    </div>
+  </div>
+
+  <!-- Scroll to Top Button -->
+  <button onclick="scrollToTop()" class="scroll-top" title="Go to top">⬆</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
